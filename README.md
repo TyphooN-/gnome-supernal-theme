@@ -1,7 +1,5 @@
 # Supernal for GNOME
 
-[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/supernal)
-
 Supernal brings the forest greens, ember reds and warm ivory of [@supernalmystic](https://x.com/supernalmystic)'s artwork to GNOME. It includes **20 original wallpapers**, one set made with [@eternalucis](https://x.com/eternalucis).
 
 The same [palette](colors.toml) works with every wallpaper.
